@@ -58,37 +58,6 @@ export default defineConfig({
         ]
       }
     },
-    fr: {
-      label: 'Français',
-      lang: 'fr-FR',
-      dir: 'ltr',
-      link: '/fr/',
-      themeConfig: {
-        nav: [
-          { text: 'FAQ', link: '/fr/faq' },
-          { text: 'Guides', link: '/fr/guides/report-status' },
-          { text: 'mahatta.sy', link: 'https://mahatta.sy' }
-        ],
-        sidebar: [
-          {
-            text: 'Démarrage',
-            items: [
-              { text: 'Présentation', link: '/fr/' },
-              { text: 'FAQ', link: '/fr/faq' },
-              { text: 'Architecture (haut niveau)', link: '/fr/architecture' }
-            ]
-          },
-          {
-            text: 'Guides pas à pas',
-            items: [
-              { text: 'Signaler la disponibilité', link: '/fr/guides/report-status' },
-              { text: 'Revendiquer une fiche POI', link: '/fr/guides/claim-station' },
-              { text: 'Partager sur WhatsApp', link: '/fr/guides/share-whatsapp' }
-            ]
-          }
-        ]
-      }
-    },
     en: {
       label: 'English',
       lang: 'en-US',
