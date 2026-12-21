@@ -1,0 +1,10 @@
+html[dir='rtl'] .VPContent,
+html[dir='rtl'] .VPDoc {
+  text-align: right;
+}
+
+html[dir='rtl'] code,
+html[dir='rtl'] pre {
+  direction: ltr;
+  text-align: left;
+}
