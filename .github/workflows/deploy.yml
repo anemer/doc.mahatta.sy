@@ -34,8 +34,6 @@ jobs:
 
       - name: Build VitePress
         run: npm run docs:build
-        env:
-          DOCS_BASE: /doc.mahatta.sy/
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
