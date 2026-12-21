@@ -3,13 +3,17 @@ import { defineConfig } from 'vitepress'
 const base = process.env.DOCS_BASE || '/'
 
 export default defineConfig({
-  title: 'Mahatta (احسن محطة)',
+  title: 'Mahatta.sy (احسن محطة)',
   description: 'Documentation publique, FAQ et guides pas à pas pour mahatta.sy',
   base,
   lastUpdated: true,
   cleanUrls: true,
-
+  head: [
+    ['link', { rel: 'icon', type: 'image/svg+xml', href: '/icons/favicon.svg' }],
+  ],
   themeConfig: {
+    logo: '/icons/favicon.svg', // ou { light: '/logo-light.svg', dark: '/logo-dark.svg' }
+
     search: {
       provider: 'local'
     },
